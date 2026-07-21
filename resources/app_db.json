@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "exe_names": ["Cursor.exe", "cursor.exe"],
+      "category": "AIAssistant",
+      "display_name": "Cursor",
+      "default_policy": "Proxy",
+      "confidence": 0.95
+    },
+    {
+      "exe_names": ["ChatGPT.exe", "chatgpt.exe"],
+      "category": "AIAssistant",
+      "display_name": "ChatGPT",
+      "default_policy": "Proxy",
+      "confidence": 0.95
+    },
+    {
+      "exe_names": ["Claude.exe", "claude.exe"],
+      "category": "AIAssistant",
+      "display_name": "Claude",
+      "default_policy": "Proxy",
+      "confidence": 0.90
+    },
+    {
+      "exe_names": ["Gemini.exe", "gemini.exe"],
+      "category": "AIAssistant",
+      "display_name": "Gemini",
+      "default_policy": "Proxy",
+      "confidence": 0.90
+    },
+    {
+      "exe_names": ["Code.exe"],
+      "category": "DevTool",
+      "display_name": "VS Code",
+      "default_policy": "Proxy",
+      "confidence": 0.85
+    },
+    {
+      "exe_names": ["GitHubDesktop.exe"],
+      "category": "DevTool",
+      "display_name": "GitHub Desktop",
+      "default_policy": "Proxy",
+      "confidence": 0.85
+    },
+    {
+      "exe_names": ["Docker Desktop.exe"],
+      "category": "DevTool",
+      "display_name": "Docker Desktop",
+      "default_policy": "Proxy",
+      "confidence": 0.80
+    },
+    {
+      "exe_names": ["Postman.exe"],
+      "category": "DevTool",
+      "display_name": "Postman",
+      "default_policy": "Proxy",
+      "confidence": 0.80
+    },
+    {
+      "exe_names": ["WeChat.exe", "wechat.exe"],
+      "category": "Domestic",
+      "display_name": "微信",
+      "default_policy": "Direct",
+      "confidence": 0.95
+    },
+    {
+      "exe_names": ["QQ.exe"],
+      "category": "Domestic",
+      "display_name": "QQ",
+      "default_policy": "Direct",
+      "confidence": 0.95
+    },
+    {
+      "exe_names": ["Feishu.exe"],
+      "category": "Domestic",
+      "display_name": "飞书",
+      "default_policy": "Direct",
+      "confidence": 0.90
+    },
+    {
+      "exe_names": ["DingTalk.exe"],
+      "category": "Domestic",
+      "display_name": "钉钉",
+      "default_policy": "Direct",
+      "confidence": 0.90
+    },
+    {
+      "exe_names": ["wps.exe"],
+      "category": "Domestic",
+      "display_name": "WPS",
+      "default_policy": "Direct",
+      "confidence": 0.85
+    },
+    {
+      "exe_names": ["chrome.exe"],
+      "category": "Browser",
+      "display_name": "Chrome",
+      "default_policy": "Direct",
+      "confidence": 0.70
+    },
+    {
+      "exe_names": ["msedge.exe"],
+      "category": "Browser",
+      "display_name": "Edge",
+      "default_policy": "Direct",
+      "confidence": 0.70
+    }
+  ]
+}

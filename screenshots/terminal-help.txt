@@ -1,0 +1,6 @@
+﻿Detected previous abnormal exit
+Per-App Proxy M5
+  --restore    Restore original network config
+  --classify   Classify a process
+  --processes  List running processes
+  --serve      Start background orchestrator

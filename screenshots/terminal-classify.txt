@@ -1,0 +1,6 @@
+﻿Process: Cursor.exe
+Category: AIAssistant
+Decision: Proxy
+Confidence: 0.95
+Source: AppDatabase
+Matched by: Cursor.exe
