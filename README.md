@@ -2,6 +2,7 @@
 ![Windows](https://img.shields.io/badge/Platform-Windows-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Release](https://img.shields.io/github/v/release/wate6r/per-app-proxy)
+
 # Per-App Proxy
 
 Automatic per-process proxy routing for Windows. Matches running applications
@@ -12,18 +13,18 @@ Clash core in real time.
 
 ## Features
 
-- **Process Discovery** 鈥?Enumerates all running Windows processes via
+- **Process Discovery** -- Enumerates all running Windows processes via
   `CreateToolhelp32Snapshot`
-- **Built-in App Database** 鈥?Classifies 15+ common applications (Cursor,
-  ChatGPT, VS Code, WeChat, QQ, Chrome, Edge, 鈥?
-- **User Rule Override** 鈥?Configure `proxy_apps` and `direct_apps` in
+- **Built-in App Database** -- Classifies 15+ common applications (Cursor,
+  ChatGPT, VS Code, WeChat, QQ, Chrome, Edge, ...)
+- **User Rule Override** -- Configure `proxy_apps` and `direct_apps` in
   `config.json` for per-app control
-- **Automatic Rule Push** 鈥?Builds `PROCESS-NAME` rules and applies them to
+- **Automatic Rule Push** -- Builds `PROCESS-NAME` rules and applies them to
   the connected Clash core via External Controller REST API
-- **Config Backup & Crash Recovery** 鈥?`original`, `working`, and
+- **Config Backup and Crash Recovery** -- `original`, `working`, and
   `pre_update` backups with SHA-256 integrity verification
-- **Config Safety Guard** 鈥?Refuses to apply rules when the count drops
-  suspiciously (>50% reduction when >100 existing rules)
+- **Config Safety Guard** -- Refuses to apply rules when the count drops
+  suspiciously (over 50% reduction when over 100 existing rules)
 
 ---
 
@@ -70,7 +71,7 @@ responsible only for CLI argument parsing and wiring.
 ### From Source
 
 ```bash
-git clone https://github.com/your-org/per-app-proxy.git
+git clone https://github.com/wate6r/per-app-proxy.git
 cd per-app-proxy
 cargo build --release
 ```
@@ -147,13 +148,13 @@ built-in app database.
 
 ## Known Limitations (v0.1.0)
 
-- **Windows only** 鈥?Uses Win32 APIs for process enumeration
-- **Mihomo only** 鈥?Requires `PROCESS-NAME` rule support
-- **No GUI** 鈥?CLI-only; GUI planned for a future milestone
-- **Exact process name matching only** 鈥?No wildcards, no path matching
-- **No domain-based routing** 鈥?Entire process goes through one route
-- **Sync HTTP client** 鈥?ureq-based; async planned for future
-- **Polling-based** 鈥?2-second fixed interval; no event-driven detection
+- **Windows only** -- Uses Win32 APIs for process enumeration
+- **Mihomo only** -- Requires `PROCESS-NAME` rule support
+- **No GUI** -- CLI-only; GUI planned for a future milestone
+- **Exact process name matching only** -- No wildcards, no path matching
+- **No domain-based routing** -- Entire process goes through one route
+- **Sync HTTP client** -- ureq-based; async planned for future
+- **Polling-based** -- 2-second fixed interval; no event-driven detection
 
 ---
 
